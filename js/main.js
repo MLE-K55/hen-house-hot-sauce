@@ -12,11 +12,11 @@
   }
 
   const recipes = [
-    {title:"[RECIPE TITLE 01]",pairing:"[SAUCE PAIRING]",time:"[PREP TIME]",intro:"A flexible sample serving idea for showing how future recipes will look.",file:"recipe-01.jpg",sample:true},
-    {title:"[RECIPE TITLE 02]",pairing:"[SAUCE PAIRING]",time:"[PREP TIME]",intro:"[SHORT RECIPE INTRODUCTION]",file:"recipe-02.jpg"},
-    {title:"[RECIPE TITLE 03]",pairing:"[SAUCE PAIRING]",time:"[PREP TIME]",intro:"[SHORT RECIPE INTRODUCTION]",file:"recipe-03.jpg"}
+    {title:"Jalapeño Lime Tamales",pairing:"Jalapeño Lime",time:"[PREP TIME]",intro:"Tamales finished with green sauce, served with rice, beans, and salad.",file:"jalapeno-lime-tamales.jpg",width:2048,height:1536,alt:"Tamale topped with green sauce beside rice, beans, and salad, with a Jalapeño Lime bottle behind the plate.",sample:true},
+    {title:"Fresno Fire Wings",pairing:"Fresno Fire",time:"[PREP TIME]",intro:"Saucy wings with carrot sticks, broccoli, and a creamy dip on the side.",file:"fresno-fire-wings.jpg",width:4000,height:1848,alt:"Red-sauced wings with carrot sticks, broccoli, and a bowl of dip, with a Fresno Fire bottle behind the plate."},
+    {title:"Hot Sauce Eggs",pairing:"Fresno Fire or Jalapeño Lime",time:"[PREP TIME]",intro:"Eggs drizzled with hot sauce, served with rice and broccoli.",file:"hot-sauce-eggs.jpg",width:4000,height:1848,alt:"Eggs drizzled with red hot sauce beside rice and broccoli, with Fresno Fire and Jalapeño Lime bottles behind the plate."}
   ];
-  function renderRecipes(){ $("#recipe-grid").innerHTML=recipes.map((r,i)=>`<article class="recipe-card"><div class="recipe-image">${placeholder("Recipe photograph","1200 × 900 • 4:3","Finished dish in warm natural light",r.file,"describe the finished dish and key visible ingredients")}</div><div class="recipe-body"><p class="eyebrow">Pairs with ${escapeHTML(r.pairing)}</p><h3>${escapeHTML(r.title)}</h3><p><strong>${escapeHTML(r.time)}</strong> · ${escapeHTML(r.intro)}</p><button class="button" type="button" data-recipe="${i}">View Recipe</button></div></article>`).join(""); }
+  function renderRecipes(){ $("#recipe-grid").innerHTML=recipes.map((r,i)=>`<article class="recipe-card"><div class="recipe-image"><img src="assets/images/recipes/${escapeHTML(r.file)}" width="${r.width}" height="${r.height}" loading="lazy" decoding="async" alt="${escapeHTML(r.alt)}"></div><div class="recipe-body"><p class="eyebrow">Pairs with ${escapeHTML(r.pairing)}</p><h3>${escapeHTML(r.title)}</h3><p>${escapeHTML(r.intro)}</p><button class="button" type="button" data-recipe="${i}">View Recipe</button></div></article>`).join(""); }
 
   const faqs = [
     ["How hot are the sauces?","[CONFIRM HEAT SCALE AND PRODUCT-SPECIFIC GUIDANCE.] Each product card uses a written heat label as well as a five-point visual scale."],
