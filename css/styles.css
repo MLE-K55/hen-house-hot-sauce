@@ -211,3 +211,26 @@ body{background-color:#f6d8d2;background-image:none}
 .brand-mark::after{display:none;content:none}
 .footer-brand .brand-mark{width:76px;height:76px;flex-basis:76px}
 @media(max-width:600px){.brand-mark{width:52px;height:52px;flex-basis:52px}.footer-brand .brand-mark{width:68px;height:68px;flex-basis:68px}}
+
+/* Contact ordering and the Wisconsin story */
+html,body{overflow-x:clip}
+.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px;margin-inline:auto}
+.product-grid .product-card:last-child{grid-column:auto;max-width:none;margin:0}
+.product-instagram{display:block;margin-top:.85rem;text-align:center;font-weight:750;color:#651d25;text-underline-offset:4px}
+.in-person-special{max-width:760px;margin:2rem auto 0;padding:1rem 1.3rem;border:2px solid #355c2b;border-radius:12px;background:#fff5f1;text-align:center}
+.founder-photo img{width:100%;height:auto;border-radius:var(--radius)}
+.wisconsin-section{padding:3rem 0;background:#355c2b;color:#fff5e8}
+.wisconsin-callout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:3rem;align-items:center}
+.wisconsin-callout h2{font-size:clamp(2rem,4vw,3rem)}
+.wisconsin-callout .eyebrow{color:#ffdb99}
+.wisconsin-sticker{display:grid;gap:.4rem;place-items:center;min-height:180px;padding:1.25rem;border:3px solid #fff3df;border-radius:50%;background:#892330;box-shadow:0 0 0 5px #892330;text-align:center;transform:rotate(-4deg)}
+.wisconsin-sticker span{font-size:.9rem;font-weight:750}.wisconsin-sticker strong{font:800 2rem var(--display)}
+.gift-section{background:#fff1e8;border-block:2px solid #355c2b}.gift-inner{max-width:760px;text-align:center}.gift-inner p{font-size:1.05rem}
+.contact-actions{margin:1.5rem 0}.button-secondary{background:#355c2b;border-color:#355c2b;box-shadow:none}
+.pickup-panel{padding:clamp(1.25rem,4vw,2.2rem);border:2px solid #355c2b;border-radius:var(--radius);background:#fff5f1;box-shadow:7px 8px 0 rgba(53,92,43,.25)}
+.pickup-panel li{margin-bottom:.75rem}.pickup-panel hr{margin:1.5rem 0;border:0;border-top:1px solid var(--line)}
+.recipe-card{display:flex;flex-direction:column}.recipe-body{display:flex;flex:1;flex-direction:column}.recipe-body .button{align-self:flex-start;margin-top:auto}
+.recipe-sources,.recipe-note{font-size:.9rem}.recipe-note{padding:.8rem;border-left:3px solid #355c2b;background:#fff1e8}.recipe-sources a{color:#651d25;text-underline-offset:3px}
+.footer-grid a{overflow-wrap:anywhere}
+@media(max-width:900px){.wisconsin-callout{gap:2rem;grid-template-columns:200px minmax(0,1fr)}}
+@media(max-width:600px){.product-grid{grid-template-columns:1fr}.wisconsin-callout{grid-template-columns:1fr}.wisconsin-sticker{width:220px;justify-self:center}.wisconsin-callout>div:last-child{text-align:center}.contact-actions .button{width:100%}.recipe-card:last-child{width:100%;max-width:none}.recipe-body .button{align-self:stretch}}
