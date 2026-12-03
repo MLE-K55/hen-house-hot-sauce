@@ -1,39 +1,4 @@
-const shopifyConfig = {
-  enabled: false,
-  storeDomain: "",
-  storefrontAccessToken: "",
-  checkoutMode: "buy-button"
-};
-
 const products = [
-  {
-    id: "fresno-fire",
-    name: "Fresno Fire",
-    subtitle: "[SHORT FLAVOR DESCRIPTION]",
-    description: "[PRODUCT DESCRIPTION - note the leading flavors and best pairings.]",
-    heatLevel: 4,
-    heatLabel: "Hot",
-    size: "5 fl oz (148 ml)",
-    price: "[PRICE]",
-    image: "assets/images/products/sauce-01.jpg",
-    badge: "Hot",
-    shopifyProductId: "",
-    shopifyHandle: "",
-    available: false
-  },
-  {
-    id: "jalapeno-lime",
-    name: "Jalapeño Lime",
-    subtitle: "[SHORT FLAVOR DESCRIPTION]",
-    description: "[PRODUCT DESCRIPTION - note the leading flavors and best pairings.]",
-    heatLevel: 2,
-    heatLabel: "Mild",
-    size: "5 fl oz (148 ml)",
-    price: "[PRICE]",
-    image: "assets/images/products/sauce-02.jpg",
-    badge: "Mild",
-    shopifyProductId: "",
-    shopifyHandle: "",
-    available: false
-  }
+  { id: "fresno-fire", name: "Fresno Fire", subtitle: "Mild heat. Big table energy.", description: "Our mild red hot sauce, ready for your favorite wings, eggs, and everyday meals.", heatLevel: 2, heatLabel: "Mild", size: "5 fl oz (148 ml)", price: "$10", image: "assets/images/products/sauce-01.jpg", alt: "Fresno Fire hot sauce bottle with red peppers in the garden.", badge: "Mild" },
+  { id: "jalapeno-lime", name: "Jalapeño Lime", subtitle: "A little green for your favorite plate.", description: "Our mild green hot sauce. Pour it over tamales, add it to eggs, or find your own favorite pairing.", heatLevel: 2, heatLabel: "Mild", size: "5 fl oz (148 ml)", price: "$10", image: "assets/images/products/sauce-02.jpg", alt: "Jalapeño Lime hot sauce bottle with green and red peppers in the garden.", badge: "Mild" }
 ];
