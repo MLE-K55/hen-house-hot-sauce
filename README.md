@@ -1,4 +1,4 @@
-# [HOT SAUCE BUSINESS NAME] website
+# Hen House Hot Sauce website
 
 This is a complete static first version built with semantic HTML, modern CSS, and vanilla JavaScript. It has no framework, build step, checkout, or secret credentials.
 
